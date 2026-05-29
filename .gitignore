@@ -1,0 +1,43 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large raw/intermediate data and generated results
+origin/*.zip
+data/Milano/original/
+data/Milano/original_csv/
+data/Milano/internet/
+data/Milano/middle/
+data/Milano/middle_fine/
+data/result*/
+
+# Model checkpoints and generated arrays
+*.pth
+*.pt
+*.npz
+*.npy
+*.pkl
+
+# Generated visualizations and reports
+data/**/*.png
+data/**/*.jpg
+data/**/*.jpeg
+data/**/*.json
+data/**/*.csv
+
+# Keep lightweight required map files
+!data/Milano/basemap_3857.tif
+!data/Milano/milan_grid.geojson

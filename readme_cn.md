@@ -52,6 +52,8 @@ Telecom Italia, 2015, "Telecommunications - SMS, Call, Internet - MI", https://d
 
 最终模型采用 TCN 结构，当前配置如下：
 
+![TCN 模型网络结构拓扑图](tcn_paper_horizontal.png)
+
 Temporal Blocks x 7
 
 Channels: 7 -> 128 -> 128 -> 128 -> 128 -> 128 -> 128 -> 128

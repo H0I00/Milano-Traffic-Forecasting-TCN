@@ -36,6 +36,8 @@ The final model is implemented in `code/tcn_new_fin_new.ipynb`.
 
 Current TCN configuration:
 
+![TCN model topology](tcn_paper_horizontal.png)
+
 Temporal Blocks x 7
 
 Channels: 7 -> 128 -> 128 -> 128 -> 128 -> 128 -> 128 -> 128
